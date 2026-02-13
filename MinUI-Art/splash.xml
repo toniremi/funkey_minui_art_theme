@@ -1,0 +1,8 @@
+<layout width="240" height="240" >
+    <!--backgroundImage-->
+    <image src="images/background_black.png" x="0" y="0" height="stretch" width="stretch" layer="0"/>
+
+
+    <!-- logo -->
+    <image src="images/logo.png" x="center" y="center" xOrigin="center" yOrigin="center" layer="1" alpha="1"/>
+</layout>
